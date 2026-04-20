@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("S3MultiUploadApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ebf23334951f753343623ff6bb5d30f40018d3b4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+246cae4cb6b4934185da7e33bf8d124f7f7e9935")]
 [assembly: System.Reflection.AssemblyProductAttribute("S3MultiUploadApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("S3MultiUploadApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
