@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>LogPulse</id>
+    <version>1.0.0</version>
+    <authors>LogPulse</authors>
+    <description>Package Description</description>
+    <packageTypes>
+      <packageType name="DotnetTool" />
+    </packageTypes>
+    <repository type="git" />
+  </metadata>
+  <files>
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\obj\DotnetToolSettings.xml" target="tools\net8.0\any\DotnetToolSettings.xml" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\LogPulse.dll" target="tools\net8.0\any\LogPulse.dll" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\LogPulse.deps.json" target="tools\net8.0\any\LogPulse.deps.json" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\LogPulse.runtimeconfig.json" target="tools\net8.0\any\LogPulse.runtimeconfig.json" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\LogPulse.pdb" target="tools\net8.0\any\LogPulse.pdb" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\Microsoft.Extensions.Configuration.dll" target="tools\net8.0\any\Microsoft.Extensions.Configuration.dll" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\Microsoft.Extensions.Configuration.Abstractions.dll" target="tools\net8.0\any\Microsoft.Extensions.Configuration.Abstractions.dll" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\Microsoft.Extensions.Configuration.Binder.dll" target="tools\net8.0\any\Microsoft.Extensions.Configuration.Binder.dll" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\Microsoft.Extensions.DependencyInjection.dll" target="tools\net8.0\any\Microsoft.Extensions.DependencyInjection.dll" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\Microsoft.Extensions.DependencyInjection.Abstractions.dll" target="tools\net8.0\any\Microsoft.Extensions.DependencyInjection.Abstractions.dll" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\Microsoft.Extensions.Logging.dll" target="tools\net8.0\any\Microsoft.Extensions.Logging.dll" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\Microsoft.Extensions.Logging.Abstractions.dll" target="tools\net8.0\any\Microsoft.Extensions.Logging.Abstractions.dll" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\Microsoft.Extensions.Logging.Configuration.dll" target="tools\net8.0\any\Microsoft.Extensions.Logging.Configuration.dll" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\Microsoft.Extensions.Logging.Console.dll" target="tools\net8.0\any\Microsoft.Extensions.Logging.Console.dll" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\Microsoft.Extensions.Options.dll" target="tools\net8.0\any\Microsoft.Extensions.Options.dll" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\Microsoft.Extensions.Options.ConfigurationExtensions.dll" target="tools\net8.0\any\Microsoft.Extensions.Options.ConfigurationExtensions.dll" />
+    <file src="C:\Users\hetvi-multiicon\AspNet\LogPulse\bin\Release\net8.0\publish\Microsoft.Extensions.Primitives.dll" target="tools\net8.0\any\Microsoft.Extensions.Primitives.dll" />
+  </files>
+</package>

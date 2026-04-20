@@ -1,0 +1,569 @@
+2026-03-20T12:00:00Z ABC100 ERROR userId=1 action=login
+2026-03-20T12:00:01Z ABC101 ERROR userId=2 action=login
+2026-03-20T12:00:02Z ABC102 WARN userId=3 action=logout
+2026-03-20T12:00:03Z ABC103 INFO userId=4 action=view
+2026-03-20T12:00:04Z ABC104 ERROR userId=1 action=login
+2026-03-20T12:00:05Z ABC105 WARN userId=2 action=update
+2026-03-20T12:00:06Z ABC106 INFO userId=3 action=view
+2026-03-20T12:00:07Z ABC107 ERROR userId=4 action=login
+2026-03-20T12:00:08Z ABC108 ERROR userId=5 action=login
+2026-03-20T12:00:09Z ABC109 WARN userId=1 action=logout
+2026-03-20T12:00:10Z ABC110 INFO userId=2 action=view
+2026-03-20T12:00:11Z ABC111 ERROR userId=3 action=login
+2026-03-20T12:00:12Z ABC112 ERROR userId=1 action=login
+2026-03-20T12:00:13Z ABC113 WARN userId=4 action=update
+2026-03-20T12:00:14Z ABC114 INFO userId=5 action=view
+2026-03-20T12:00:15Z ABC115 ERROR userId=2 action=login
+2026-03-20T12:00:16Z ABC116 ERROR userId=3 action=login
+2026-03-20T12:00:17Z ABC117 WARN userId=1 action=logout
+2026-03-20T12:00:18Z ABC118 INFO userId=4 action=view
+2026-03-20T12:00:19Z ABC119 ERROR userId=5 action=login
+2026-03-20T12:00:20Z ABC120 ERROR userId=1 action=login
+2026-03-20T12:00:21Z ABC121 WARN userId=2 action=update
+2026-03-20T12:00:22Z ABC122 INFO userId=3 action=view
+2026-03-20T12:00:23Z ABC123 ERROR userId=4 action=login
+2026-03-20T12:00:24Z ABC124 ERROR userId=5 action=login
+2026-03-20T12:00:25Z ABC125 WARN userId=1 action=logout
+2026-03-20T12:00:26Z ABC126 INFO userId=2 action=view
+2026-03-20T12:00:27Z ABC127 ERROR userId=3 action=login
+2026-03-20T12:00:28Z ABC128 ERROR userId=4 action=login
+2026-03-20T12:00:29Z ABC129 WARN userId=5 action=update
+2026-03-20T12:00:30Z ABC130 INFO userId=1 action=view
+2026-03-20T12:00:31Z ABC131 ERROR userId=2 action=login
+2026-03-20T12:00:32Z ABC132 ERROR userId=3 action=login
+2026-03-20T12:00:33Z ABC133 WARN userId=4 action=logout
+2026-03-20T12:00:34Z ABC134 INFO userId=5 action=view
+2026-03-20T12:00:35Z ABC135 ERROR userId=1 action=login
+2026-03-20T12:00:36Z ABC136 ERROR userId=2 action=login
+2026-03-20T12:00:37Z ABC137 WARN userId=3 action=update
+2026-03-20T12:00:38Z ABC138 INFO userId=4 action=view
+2026-03-20T12:00:39Z ABC139 ERROR userId=5 action=login
+2026-03-20T12:00:40Z ABC140 ERROR userId=1 action=login
+2026-03-20T12:00:41Z ABC141 WARN userId=2 action=logout
+2026-03-20T12:00:42Z ABC142 INFO userId=3 action=view
+2026-03-20T12:00:43Z ABC143 ERROR userId=4 action=login
+2026-03-20T12:00:44Z ABC144 ERROR userId=5 action=login
+2026-03-20T12:00:45Z ABC145 WARN userId=1 action=update
+2026-03-20T12:00:46Z ABC146 INFO userId=2 action=view
+2026-03-20T12:00:47Z ABC147 ERROR userId=3 action=login
+2026-03-20T12:00:48Z ABC148 ERROR userId=4 action=login
+2026-03-20T12:00:49Z ABC149 WARN userId=5 action=logout
+2026-03-20T12:00:50Z ABC150 INFO userId=1 action=view
+2026-03-20T12:00:51Z ABC151 ERROR userId=2 action=login
+2026-03-20T12:00:52Z ABC152 ERROR userId=3 action=login
+2026-03-20T12:00:53Z ABC153 WARN userId=4 action=update
+2026-03-20T12:00:54Z ABC154 INFO userId=5 action=view
+2026-03-20T12:00:55Z ABC155 ERROR userId=1 action=login
+2026-03-20T12:00:56Z ABC156 ERROR userId=2 action=login
+2026-03-20T12:00:57Z ABC157 WARN userId=3 action=logout
+2026-03-20T12:00:58Z ABC158 INFO userId=4 action=view
+2026-03-20T12:00:59Z ABC159 ERROR userId=5 action=login
+2026-03-20T12:01:00Z ABC160 ERROR userId=1 action=login
+2026-03-20T12:01:01Z ABC161 WARN userId=2 action=update
+2026-03-20T12:01:02Z ABC162 INFO userId=3 action=view
+2026-03-20T12:01:03Z ABC163 ERROR userId=4 action=login
+2026-03-20T12:01:04Z ABC164 ERROR userId=5 action=login
+2026-03-20T12:01:05Z ABC165 WARN userId=1 action=logout
+2026-03-20T12:01:06Z ABC166 INFO userId=2 action=view
+2026-03-20T12:01:07Z ABC167 ERROR userId=3 action=login
+2026-03-20T12:01:08Z ABC168 ERROR userId=4 action=login
+2026-03-20T12:01:09Z ABC169 WARN userId=5 action=update
+2026-03-20T12:01:10Z ABC170 INFO userId=1 action=view
+2026-03-20T12:01:11Z ABC171 ERROR userId=2 action=login
+2026-03-20T12:01:12Z ABC172 ERROR userId=3 action=login
+2026-03-20T12:01:13Z ABC173 WARN userId=4 action=logout
+2026-03-20T12:01:14Z ABC174 INFO userId=5 action=view
+2026-03-20T12:01:15Z ABC175 ERROR userId=1 action=login
+2026-03-20T12:01:16Z ABC176 ERROR userId=2 action=login
+2026-03-20T12:01:17Z ABC177 WARN userId=3 action=update
+2026-03-20T12:01:18Z ABC178 INFO userId=4 action=view
+2026-03-20T12:01:19Z ABC179 ERROR userId=5 action=login
+2026-03-20T12:01:20Z ABC180 ERROR userId=1 action=login
+2026-03-20T12:01:21Z ABC181 WARN userId=2 action=logout
+2026-03-20T12:01:22Z ABC182 INFO userId=3 action=view
+2026-03-20T12:01:23Z ABC183 ERROR userId=4 action=login
+2026-03-20T12:01:24Z ABC184 ERROR userId=5 action=login
+2026-03-20T12:00:00Z ABC100 ERROR userId=1 action=login
+2026-03-20T12:00:01Z ABC101 WARN userId=2 action=logout
+2026-03-20T12:00:02Z ABC102 INFO userId=3 action=view
+2026-03-20T12:00:03Z ABC103 ERROR userId=4 action=update
+2026-03-20T12:00:04Z ABC104 WARN userId=5 action=login
+2026-03-20T12:00:05Z ABC105 INFO userId=1 action=view
+2026-03-20T12:00:06Z ABC106 ERROR userId=2 action=login
+2026-03-20T12:00:07Z ABC107 WARN userId=3 action=update
+2026-03-20T12:00:08Z ABC108 INFO userId=4 action=view
+2026-03-20T12:00:09Z ABC109 ERROR userId=5 action=login
+2026-03-20T12:00:10Z ABC110 WARN userId=1 action=logout
+2026-03-20T12:00:11Z ABC111 INFO userId=2 action=view
+2026-03-20T12:00:12Z ABC112 ERROR userId=3 action=login
+2026-03-20T12:00:13Z ABC113 WARN userId=4 action=update
+2026-03-20T12:00:14Z ABC114 INFO userId=5 action=view
+2026-03-20T12:00:15Z ABC115 ERROR userId=1 action=login
+2026-03-20T12:00:16Z ABC116 WARN userId=2 action=logout
+2026-03-20T12:00:17Z ABC117 INFO userId=3 action=view
+2026-03-20T12:00:18Z ABC118 ERROR userId=4 action=login
+2026-03-20T12:00:19Z ABC119 WARN userId=5 action=update
+2026-03-20T12:00:20Z ABC120 INFO userId=1 action=view
+2026-03-20T12:00:00Z ABC100 ERROR userId=1 action=login
+2026-03-20T12:00:01Z ABC101 ERROR userId=2 action=login
+2026-03-20T12:00:02Z ABC102 WARN userId=3 action=logout
+2026-03-20T12:00:03Z ABC103 INFO userId=4 action=view
+2026-03-20T12:00:04Z ABC104 ERROR userId=5 action=login
+2026-03-20T12:00:05Z ABC105 WARN userId=1 action=update
+2026-03-20T12:00:06Z ABC106 INFO userId=2 action=view
+2026-03-20T12:00:07Z ABC107 ERROR userId=3 action=login
+2026-03-20T12:00:08Z ABC108 ERROR userId=4 action=login
+2026-03-20T12:00:09Z ABC109 WARN userId=5 action=logout
+2026-03-20T12:00:10Z ABC110 INFO userId=1 action=view
+2026-03-20T12:00:11Z ABC111 ERROR userId=2 action=login
+2026-03-20T12:00:12Z ABC112 ERROR userId=3 action=login
+2026-03-20T12:00:13Z ABC113 WARN userId=4 action=update
+2026-03-20T12:00:14Z ABC114 INFO userId=5 action=view
+2026-03-20T12:00:15Z ABC115 ERROR userId=1 action=login
+2026-03-20T12:00:16Z ABC116 ERROR userId=2 action=login
+2026-03-20T12:00:17Z ABC117 WARN userId=3 action=logout
+2026-03-20T12:00:18Z ABC118 INFO userId=4 action=view
+2026-03-20T12:00:19Z ABC119 ERROR userId=5 action=login
+2026-03-20T12:00:20Z ABC120 ERROR userId=1 action=login
+2026-03-20T12:00:21Z ABC121 WARN userId=2 action=update
+2026-03-20T12:00:22Z ABC122 INFO userId=3 action=view
+2026-03-20T12:00:23Z ABC123 ERROR userId=4 action=login
+2026-03-20T12:00:24Z ABC124 ERROR userId=5 action=login
+2026-03-20T12:00:25Z ABC125 WARN userId=1 action=logout
+2026-03-20T12:00:26Z ABC126 INFO userId=2 action=view
+2026-03-20T12:00:27Z ABC127 ERROR userId=3 action=login
+2026-03-20T12:00:28Z ABC128 ERROR userId=4 action=login
+2026-03-20T12:00:29Z ABC129 WARN userId=5 action=update
+2026-03-20T12:00:30Z ABC130 INFO userId=1 action=view
+2026-03-20T12:00:31Z ABC131 ERROR userId=2 action=login
+2026-03-20T12:00:32Z ABC132 ERROR userId=3 action=login
+2026-03-20T12:00:33Z ABC133 WARN userId=4 action=logout
+2026-03-20T12:00:34Z ABC134 INFO userId=5 action=view
+2026-03-20T12:00:35Z ABC135 ERROR userId=1 action=login
+2026-03-20T12:00:36Z ABC136 ERROR userId=2 action=login
+2026-03-20T12:00:37Z ABC137 WARN userId=3 action=update
+2026-03-20T12:00:38Z ABC138 INFO userId=4 action=view
+2026-03-20T12:00:39Z ABC139 ERROR userId=5 action=login
+2026-03-20T12:00:40Z ABC140 ERROR userId=1 action=login
+2026-03-20T12:00:41Z ABC141 WARN userId=2 action=logout
+2026-03-20T12:00:42Z ABC142 INFO userId=3 action=view
+2026-03-20T12:00:43Z ABC143 ERROR userId=4 action=login
+2026-03-20T12:00:44Z ABC144 ERROR userId=5 action=login
+2026-03-20T12:00:45Z ABC145 WARN userId=1 action=update
+2026-03-20T12:00:46Z ABC146 INFO userId=2 action=view
+2026-03-20T12:00:47Z ABC147 ERROR userId=3 action=login
+2026-03-20T12:00:48Z ABC148 ERROR userId=4 action=login
+2026-03-20T12:00:49Z ABC149 WARN userId=5 action=logout
+2026-03-20T12:00:50Z ABC150 INFO userId=1 action=view2026-03-24 16:47:49 [INFO] Uploading: C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\Logger.cs
+2026-03-24 16:47:49 [INFO] Uploading: C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\Program.cs
+2026-03-24 16:47:49 [INFO] Uploading: C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\logs.txt
+2026-03-24 16:47:49 [INFO] Uploading: C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\S3MultiUploadApp.csproj
+2026-03-24 16:47:49 [INFO] Uploading: C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\S3MultiUploadApp.sln
+2026-03-24 16:47:53 [INFO] Uploaded: C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\Program.cs
+2026-03-24 16:47:53 [INFO] Uploaded: C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\S3MultiUploadApp.csproj
+2026-03-24 16:47:53 [INFO] Uploaded: C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\logs.txt
+2026-03-24 16:47:53 [INFO] Uploaded: C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\S3MultiUploadApp.sln
+2026-03-24 16:47:53 [INFO] Uploaded: C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\Logger.cs
+2026-03-24 16:47:53 [INFO] ===== FINAL REPORT =====
+2026-03-24 16:47:53 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\S3MultiUploadApp.csproj → Success
+2026-03-24 16:47:53 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\Logger.cs → Success
+2026-03-24 16:47:53 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\Program.cs → Success
+2026-03-24 16:47:53 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\S3MultiUploadApp.sln → Success
+2026-03-24 16:47:53 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\logs.txt → Success
+2026-03-24 16:47:53 [INFO] Total Errors: 0
+2026-03-24 16:58:49 [INFO] Deleting all files from bucket...
+2026-03-24 16:58:51 [INFO] Deleted: Data.js
+2026-03-24 16:58:51 [INFO] Deleted: Demo.bak
+2026-03-24 16:58:51 [INFO] Deleted: File.csv
+2026-03-24 16:58:51 [INFO] Deleted: Logger.cs
+2026-03-24 16:58:52 [INFO] Deleted: Program.cs
+2026-03-24 16:58:52 [INFO] Deleted: S3MultiUploadApp.csproj
+2026-03-24 16:58:52 [INFO] Deleted: S3MultiUploadApp.sln
+2026-03-24 16:58:52 [INFO] Deleted: data.json
+2026-03-24 16:58:52 [INFO] Deleted: large_test.bak
+2026-03-24 16:58:52 [INFO] Deleted: logs.txt
+2026-03-24 16:58:52 [INFO] Deleted: text.txt
+2026-03-24 16:58:52 [INFO] All files deleted successfully!
+2026-03-24 16:58:52 [INFO] Creating folder: hetvi/
+2026-03-24 16:58:52 [INFO] Folder created successfully!
+2026-03-24 16:58:52 [INFO] Uploading: logs.txt
+2026-03-24 16:58:52 [INFO] Uploaded: hetvi/logs.txt
+2026-03-24 17:33:20 [INFO] Deleting all files from bucket...
+2026-03-24 17:33:20 [INFO] Deleted: hetvi/
+2026-03-24 17:33:20 [INFO] Deleted: hetvi/logs.txt
+2026-03-24 17:33:20 [INFO] Deleted: mudit/
+2026-03-24 17:33:20 [INFO] All files deleted successfully!
+2026-03-24 17:33:20 [INFO] Creating folder: hetvi/
+2026-03-24 17:33:20 [INFO] Folder created successfully!
+2026-03-24 17:33:20 [INFO] Uploading: Logger.cs
+2026-03-24 17:33:20 [INFO] Uploading: logs.txt
+2026-03-24 17:33:21 [INFO] Uploaded: hetvi/logs.txt
+2026-03-24 17:33:21 [INFO] Uploaded: hetvi/Logger.cs
+2026-03-24 17:42:53 [INFO] Deleting all files from bucket...
+2026-03-24 17:42:53 [INFO] Deleted: hetvi/
+2026-03-24 17:42:53 [INFO] Deleted: hetvi/Logger.cs
+2026-03-24 17:42:53 [INFO] Deleted: hetvi/logs.txt
+2026-03-24 17:42:54 [INFO] Deleted: mudit/
+2026-03-24 17:42:54 [INFO] Deleted: mudit/employees.json
+2026-03-24 17:42:54 [INFO] Deleted: mudit/notes.txt
+2026-03-24 17:42:54 [INFO] Deleted: mudit/orders.csv
+2026-03-24 17:42:54 [INFO] Deleted: mudit/system.log
+2026-03-24 17:42:54 [INFO] All files deleted successfully!
+2026-03-24 17:42:54 [INFO] Creating folder: hetvi/
+2026-03-24 17:42:54 [INFO] Folder created successfully!
+2026-03-24 17:42:54 [INFO] Uploading: Program.cs
+2026-03-24 17:42:54 [INFO] Uploading: Logger.cs
+2026-03-24 17:42:54 [INFO] Uploaded: hetvi/Program.cs
+2026-03-24 17:42:54 [INFO] Uploaded: hetvi/Logger.cs
+2026-03-24 17:42:54 [INFO] ===== FINAL REPORT =====
+2026-03-24 17:42:54 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\Logger.cs → Success
+2026-03-24 17:42:54 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\Program.cs → Success
+2026-03-24 17:42:54 [INFO] Total Errors: 0
+2026-03-24 17:50:39 [INFO] Deleting all files from bucket...
+2026-03-24 17:50:40 [INFO] Deleted: hetvi/
+2026-03-24 17:50:40 [INFO] Deleted: hetvi/Logger.cs
+2026-03-24 17:50:40 [INFO] Deleted: hetvi/Program.cs
+2026-03-24 17:50:40 [INFO] Deleted: mudit/employees.json
+2026-03-24 17:50:40 [INFO] Deleted: mudit/notes.txt
+2026-03-24 17:50:40 [INFO] Deleted: mudit/orders.csv
+2026-03-24 17:50:40 [INFO] Deleted: mudit/system.log
+2026-03-24 17:50:40 [INFO] All files deleted successfully!
+2026-03-24 17:50:40 [INFO] Creating folder: hetvi/
+2026-03-24 17:50:40 [INFO] Folder created successfully!
+2026-03-24 17:50:40 [INFO] Uploading: data.csv
+2026-03-24 17:50:40 [INFO] Uploading: data.json
+2026-03-24 17:50:40 [INFO] Uploading: config.xml
+2026-03-24 17:50:40 [INFO] Uploading: index.html
+2026-03-24 17:50:40 [INFO] Uploading: app.log
+2026-03-24 17:50:40 [INFO] Uploaded: hetvi/index.html
+2026-03-24 17:50:40 [INFO] Uploading: logs.txt
+2026-03-24 17:50:40 [INFO] Uploaded: hetvi/logs.txt
+2026-03-24 17:50:40 [INFO] Uploading: notes.txt
+2026-03-24 17:50:41 [INFO] Uploaded: hetvi/notes.txt
+2026-03-24 18:01:27 [INFO] Skipped (already exists): config.xml
+2026-03-24 18:01:27 [INFO] Skipped (already exists): app.log
+2026-03-24 18:01:27 [INFO] Skipped (already exists): index.html
+2026-03-24 18:01:27 [INFO] Skipped (already exists): data.csv
+2026-03-24 18:01:27 [INFO] Skipped (already exists): data.json
+2026-03-24 18:01:27 [INFO] Skipped (already exists): notes.txt
+2026-03-24 18:01:27 [INFO] ===== FINAL REPORT =====
+2026-03-24 18:01:27 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.json → Skipped
+2026-03-24 18:01:27 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\app.log → Skipped
+2026-03-24 18:01:27 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\index.html → Skipped
+2026-03-24 18:01:27 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\notes.txt → Skipped
+2026-03-24 18:01:27 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\config.xml → Skipped
+2026-03-24 18:01:27 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.csv → Skipped
+2026-03-24 18:01:27 [INFO] Total Errors: 0
+2026-03-24 18:37:31 [INFO] Uploading (overwrite): data.csv
+2026-03-24 18:37:31 [INFO] Uploading (overwrite): config.xml
+2026-03-24 18:37:31 [INFO] Uploading (overwrite): data.json
+2026-03-24 18:37:31 [INFO] Uploading (overwrite): app.log
+2026-03-24 18:37:31 [INFO] Uploading (overwrite): index.html
+2026-03-24 18:37:31 [INFO] Uploaded: hetvi/data.json
+2026-03-24 18:37:31 [INFO] Uploaded: hetvi/config.xml
+2026-03-24 18:37:31 [INFO] Uploaded: hetvi/data.csv
+2026-03-24 18:37:31 [INFO] Uploaded: hetvi/index.html
+2026-03-24 18:37:31 [INFO] Uploaded: hetvi/app.log
+2026-03-24 18:37:31 [INFO] Uploading (overwrite): notes.txt
+2026-03-24 18:37:32 [INFO] Uploaded: hetvi/notes.txt
+2026-03-24 18:37:32 [INFO] ===== FINAL REPORT =====
+2026-03-24 18:37:32 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.json → Uploaded
+2026-03-24 18:37:32 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\app.log → Uploaded
+2026-03-24 18:37:32 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\index.html → Uploaded
+2026-03-24 18:37:32 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\notes.txt → Uploaded
+2026-03-24 18:37:32 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\config.xml → Uploaded
+2026-03-24 18:37:32 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.csv → Uploaded
+2026-03-24 18:37:32 [INFO] Total Errors: 0
+2026-03-25 10:00:18 [INFO] Uploading: data.json
+2026-03-25 10:00:18 [INFO] Uploading: data.csv
+2026-03-25 10:00:18 [INFO] Uploading: config.xml
+2026-03-25 10:00:18 [INFO] Uploading: app.log
+2026-03-25 10:00:18 [INFO] Uploading: index.html
+2026-03-25 10:00:18 [INFO] index.html → 100.00% uploaded
+2026-03-25 10:00:18 [INFO] data.json → 100.00% uploaded
+2026-03-25 10:00:18 [INFO] data.csv → 100.00% uploaded
+2026-03-25 10:00:18 [INFO] config.xml → 100.00% uploaded
+2026-03-25 10:00:18 [INFO] app.log → 100.00% uploaded
+2026-03-25 10:00:18 [INFO] Uploaded: hetvi/data.csv
+2026-03-25 10:00:18 [INFO] Uploaded: hetvi/config.xml
+2026-03-25 10:00:18 [INFO] Uploaded: hetvi/index.html
+2026-03-25 10:00:18 [INFO] Uploaded: hetvi/app.log
+2026-03-25 10:00:18 [INFO] Uploaded: hetvi/data.json
+2026-03-25 10:00:18 [INFO] Uploading: notes.txt
+2026-03-25 10:00:18 [INFO] notes.txt → 100.00% uploaded
+2026-03-25 10:00:18 [INFO] Uploaded: hetvi/notes.txt
+2026-03-25 10:00:18 [INFO] ===== FINAL REPORT =====
+2026-03-25 10:00:18 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.json → Uploaded (100.00%)
+2026-03-25 10:00:18 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\app.log → Uploaded (100.00%)
+2026-03-25 10:00:18 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\index.html → Uploaded (100.00%)
+2026-03-25 10:00:18 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\notes.txt → Uploaded (100.00%)
+2026-03-25 10:00:18 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\config.xml → Uploaded (100.00%)
+2026-03-25 10:00:18 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.csv → Uploaded (100.00%)
+2026-03-25 10:00:18 [INFO] Total Errors: 0
+2026-03-25 10:10:12 [INFO] [THREAD 5] START: index.html
+2026-03-25 10:10:12 [INFO] [THREAD 1] START: app.log
+2026-03-25 10:10:12 [INFO] [THREAD 2] START: config.xml
+2026-03-25 10:10:12 [INFO] Next: config.xml | Remaining: 5
+2026-03-25 10:10:12 [INFO] [THREAD 3] START: data.csv
+2026-03-25 10:10:12 [INFO] Next: notes.txt | Remaining: 1
+2026-03-25 10:10:12 [INFO] Next: data.json | Remaining: 4
+2026-03-25 10:10:12 [INFO] [THREAD 4] START: data.json
+2026-03-25 10:10:12 [INFO] Next: data.json | Remaining: 3
+2026-03-25 10:10:12 [INFO] Next: index.html | Remaining: 2
+2026-03-25 10:10:13 [INFO] [THREAD ] config.xml → 100.00% | Remaining: 1
+2026-03-25 10:10:13 [INFO] [THREAD ] data.json → 100.00% | Remaining: 1
+2026-03-25 10:10:13 [INFO] [THREAD ] data.csv → 100.00% | Remaining: 1
+2026-03-25 10:10:13 [INFO] [THREAD ] app.log → 100.00% | Remaining: 1
+2026-03-25 10:10:13 [INFO] [THREAD ] index.html → 100.00% | Remaining: 1
+2026-03-25 10:10:13 [ERROR] ❌ FAILED: data.csv | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:13 [ERROR] ❌ FAILED: data.json | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:13 [ERROR] ❌ FAILED: index.html | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:13 [ERROR] ❌ FAILED: app.log | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:13 [ERROR] ❌ FAILED: config.xml | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:13 [INFO] [THREAD ] START: notes.txt
+2026-03-25 10:10:13 [INFO] Next: None | Remaining: 0
+2026-03-25 10:10:13 [INFO] [THREAD ] notes.txt → 100.00% | Remaining: 0
+2026-03-25 10:10:13 [ERROR] ❌ FAILED: notes.txt | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:13 [INFO] ===== FINAL REPORT =====
+2026-03-25 10:10:13 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.json → Failed (100.00%)
+2026-03-25 10:10:13 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:13 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\app.log → Failed (100.00%)
+2026-03-25 10:10:13 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:13 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\index.html → Failed (100.00%)
+2026-03-25 10:10:13 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:13 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\notes.txt → Failed (100.00%)
+2026-03-25 10:10:13 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:13 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\config.xml → Failed (100.00%)
+2026-03-25 10:10:13 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:13 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.csv → Failed (100.00%)
+2026-03-25 10:10:13 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:13 [INFO] Total Errors: 6
+2026-03-25 10:10:21 [INFO] [THREAD 3] START: data.csv
+2026-03-25 10:10:21 [INFO] [THREAD 4] START: data.json
+2026-03-25 10:10:21 [INFO] [THREAD 2] START: config.xml
+2026-03-25 10:10:21 [INFO] [THREAD 5] START: index.html
+2026-03-25 10:10:21 [INFO] [THREAD 1] START: app.log
+2026-03-25 10:10:21 [INFO] Next: data.json | Remaining: 3
+2026-03-25 10:10:21 [INFO] Next: index.html | Remaining: 2
+2026-03-25 10:10:21 [INFO] Next: data.csv | Remaining: 4
+2026-03-25 10:10:21 [INFO] Next: notes.txt | Remaining: 1
+2026-03-25 10:10:21 [INFO] Next: config.xml | Remaining: 5
+2026-03-25 10:10:22 [INFO] [THREAD ] config.xml → 100.00% | Remaining: 1
+2026-03-25 10:10:22 [INFO] [THREAD ] data.json → 100.00% | Remaining: 1
+2026-03-25 10:10:22 [INFO] [THREAD ] app.log → 100.00% | Remaining: 1
+2026-03-25 10:10:22 [INFO] [THREAD ] index.html → 100.00% | Remaining: 1
+2026-03-25 10:10:22 [INFO] [THREAD ] data.csv → 100.00% | Remaining: 1
+2026-03-25 10:10:22 [ERROR] ❌ FAILED: data.csv | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:22 [ERROR] ❌ FAILED: index.html | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:22 [ERROR] ❌ FAILED: app.log | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:22 [ERROR] ❌ FAILED: config.xml | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:22 [ERROR] ❌ FAILED: data.json | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:22 [INFO] [THREAD ] START: notes.txt
+2026-03-25 10:10:22 [INFO] Next: None | Remaining: 0
+2026-03-25 10:10:22 [INFO] [THREAD ] notes.txt → 100.00% | Remaining: 0
+2026-03-25 10:10:22 [ERROR] ❌ FAILED: notes.txt | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:22 [INFO] ===== FINAL REPORT =====
+2026-03-25 10:10:22 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.json → Failed (100.00%)
+2026-03-25 10:10:22 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:22 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\app.log → Failed (100.00%)
+2026-03-25 10:10:22 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:22 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\index.html → Failed (100.00%)
+2026-03-25 10:10:22 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:22 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\notes.txt → Failed (100.00%)
+2026-03-25 10:10:22 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:22 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\config.xml → Failed (100.00%)
+2026-03-25 10:10:22 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:22 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.csv → Failed (100.00%)
+2026-03-25 10:10:22 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:10:22 [INFO] Total Errors: 6
+2026-03-25 10:32:18 [INFO] [THREAD 7] START: data.csv
+2026-03-25 10:32:18 [INFO] [THREAD 6] START: app.log
+2026-03-25 10:32:18 [INFO] Next: notes.txt | Remaining: 3
+2026-03-25 10:32:18 [INFO] [THREAD 8] START: data.json
+2026-03-25 10:32:18 [INFO] [THREAD 4] START: config.xml
+2026-03-25 10:32:18 [INFO] [THREAD 9] START: index.html
+2026-03-25 10:32:18 [INFO] Next: notes.txt | Remaining: 3
+2026-03-25 10:32:18 [INFO] Next: notes.txt | Remaining: 2
+2026-03-25 10:32:18 [INFO] Next: notes.txt | Remaining: 1
+2026-03-25 10:32:18 [INFO] Next: notes.txt | Remaining: 1
+2026-03-25 10:32:18 [ERROR] ❌ FAILED: index.html | Error making request with Error Code Forbidden and Http Status Code Forbidden. No further error information was returned by the service.
+2026-03-25 10:32:18 [ERROR] ❌ FAILED: data.csv | Error making request with Error Code Forbidden and Http Status Code Forbidden. No further error information was returned by the service.
+2026-03-25 10:32:18 [ERROR] ❌ FAILED: app.log | Error making request with Error Code Forbidden and Http Status Code Forbidden. No further error information was returned by the service.
+2026-03-25 10:32:18 [ERROR] ❌ FAILED: config.xml | Error making request with Error Code Forbidden and Http Status Code Forbidden. No further error information was returned by the service.
+2026-03-25 10:32:18 [ERROR] ❌ FAILED: data.json | Error making request with Error Code Forbidden and Http Status Code Forbidden. No further error information was returned by the service.
+2026-03-25 10:32:18 [INFO] [THREAD 8] START: notes.txt
+2026-03-25 10:32:18 [INFO] Next: None | Remaining: 0
+2026-03-25 10:32:19 [ERROR] ❌ FAILED: notes.txt | Error making request with Error Code Forbidden and Http Status Code Forbidden. No further error information was returned by the service.
+2026-03-25 10:32:19 [INFO] ===== FINAL REPORT =====
+2026-03-25 10:32:19 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.json → Failed (0.00%)
+2026-03-25 10:32:19 [ERROR] Error: Error making request with Error Code Forbidden and Http Status Code Forbidden. No further error information was returned by the service.
+2026-03-25 10:32:19 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\app.log → Failed (0.00%)
+2026-03-25 10:32:19 [ERROR] Error: Error making request with Error Code Forbidden and Http Status Code Forbidden. No further error information was returned by the service.
+2026-03-25 10:32:19 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\index.html → Failed (0.00%)
+2026-03-25 10:32:19 [ERROR] Error: Error making request with Error Code Forbidden and Http Status Code Forbidden. No further error information was returned by the service.
+2026-03-25 10:32:19 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\notes.txt → Failed (0.00%)
+2026-03-25 10:32:19 [ERROR] Error: Error making request with Error Code Forbidden and Http Status Code Forbidden. No further error information was returned by the service.
+2026-03-25 10:32:19 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\config.xml → Failed (0.00%)
+2026-03-25 10:32:19 [ERROR] Error: Error making request with Error Code Forbidden and Http Status Code Forbidden. No further error information was returned by the service.
+2026-03-25 10:32:19 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.csv → Failed (0.00%)
+2026-03-25 10:32:19 [ERROR] Error: Error making request with Error Code Forbidden and Http Status Code Forbidden. No further error information was returned by the service.
+2026-03-25 10:32:19 [INFO] Total Errors: 6
+2026-03-25 10:32:48 [INFO] [THREAD 1] START: data.csv
+2026-03-25 10:32:48 [INFO] [THREAD 3] START: app.log
+2026-03-25 10:32:48 [INFO] [THREAD 4] START: data.json
+2026-03-25 10:32:48 [INFO] [THREAD 5] START: index.html
+2026-03-25 10:32:48 [INFO] [THREAD 2] START: config.xml
+2026-03-25 10:32:48 [INFO] Next: notes.txt | Remaining: 1
+2026-03-25 10:32:48 [INFO] Next: notes.txt | Remaining: 1
+2026-03-25 10:32:48 [INFO] Next: notes.txt | Remaining: 1
+2026-03-25 10:32:48 [INFO] Next: notes.txt | Remaining: 1
+2026-03-25 10:32:48 [INFO] Next: notes.txt | Remaining: 1
+2026-03-25 10:32:49 [INFO] [THREAD ] data.csv → 100.00% | Remaining: 1
+2026-03-25 10:32:49 [INFO] [THREAD ] index.html → 100.00% | Remaining: 1
+2026-03-25 10:32:49 [INFO] [THREAD ] data.json → 100.00% | Remaining: 1
+2026-03-25 10:32:49 [INFO] [THREAD ] app.log → 100.00% | Remaining: 1
+2026-03-25 10:32:49 [INFO] [THREAD ] config.xml → 100.00% | Remaining: 1
+2026-03-25 10:32:49 [ERROR] ❌ FAILED: config.xml | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:32:49 [ERROR] ❌ FAILED: data.csv | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:32:49 [ERROR] ❌ FAILED: data.json | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:32:49 [ERROR] ❌ FAILED: app.log | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:32:49 [ERROR] ❌ FAILED: index.html | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:32:49 [INFO] [THREAD ] START: notes.txt
+2026-03-25 10:32:49 [INFO] Next: None | Remaining: 0
+2026-03-25 10:32:49 [INFO] [THREAD ] notes.txt → 100.00% | Remaining: 0
+2026-03-25 10:32:49 [ERROR] ❌ FAILED: notes.txt | The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:32:49 [INFO] ===== FINAL REPORT =====
+2026-03-25 10:32:49 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.json → Failed (100.00%)
+2026-03-25 10:32:49 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:32:49 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\app.log → Failed (100.00%)
+2026-03-25 10:32:49 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:32:49 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\index.html → Failed (100.00%)
+2026-03-25 10:32:49 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:32:49 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\notes.txt → Failed (100.00%)
+2026-03-25 10:32:49 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:32:49 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\config.xml → Failed (100.00%)
+2026-03-25 10:32:49 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:32:49 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.csv → Failed (100.00%)
+2026-03-25 10:32:49 [ERROR] Error: The AWS Access Key Id you provided does not exist in our records.
+2026-03-25 10:32:49 [INFO] Total Errors: 6
+2026-03-25 10:52:08 [INFO] [THREAD 1] START: app.log
+2026-03-25 10:52:08 [INFO] [THREAD 4] START: data.csv
+2026-03-25 10:52:08 [INFO] [THREAD 5] START: index.html
+2026-03-25 10:52:08 [INFO] [THREAD 3] START: config.xml
+2026-03-25 10:52:08 [INFO] [THREAD 2] START: data.json
+2026-03-25 10:52:08 [INFO] Next: data.json | Remaining: 4
+2026-03-25 10:52:08 [INFO] Next: data.json | Remaining: 3
+2026-03-25 10:52:08 [INFO] Next: notes.txt | Remaining: 1
+2026-03-25 10:52:08 [INFO] Next: data.json | Remaining: 4
+2026-03-25 10:52:08 [INFO] Next: index.html | Remaining: 2
+2026-03-25 10:52:08 [INFO] [THREAD ] data.csv → 100.00% | Remaining: 1
+2026-03-25 10:52:08 [INFO] [THREAD ] data.json → 100.00% | Remaining: 1
+2026-03-25 10:52:08 [INFO] [THREAD ] config.xml → 100.00% | Remaining: 1
+2026-03-25 10:52:08 [INFO] [THREAD ] app.log → 100.00% | Remaining: 1
+2026-03-25 10:52:08 [INFO] [THREAD ] index.html → 100.00% | Remaining: 1
+2026-03-25 10:52:09 [INFO] ✅ DONE: app.log | Completed: 3/6
+2026-03-25 10:52:09 [INFO] ✅ DONE: data.csv | Completed: 4/6
+2026-03-25 10:52:09 [INFO] ✅ DONE: index.html | Completed: 1/6
+2026-03-25 10:52:09 [INFO] ✅ DONE: data.json | Completed: 5/6
+2026-03-25 10:52:09 [INFO] ✅ DONE: config.xml | Completed: 2/6
+2026-03-25 10:52:09 [INFO] [THREAD ] START: notes.txt
+2026-03-25 10:52:09 [INFO] Next: None | Remaining: 0
+2026-03-25 10:52:09 [INFO] [THREAD ] notes.txt → 100.00% | Remaining: 0
+2026-03-25 10:52:09 [INFO] ✅ DONE: notes.txt | Completed: 6/6
+2026-03-25 10:52:09 [INFO] ===== FINAL REPORT =====
+2026-03-25 10:52:09 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.json → Uploaded (100.00%)
+2026-03-25 10:52:09 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\app.log → Uploaded (100.00%)
+2026-03-25 10:52:09 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\index.html → Uploaded (100.00%)
+2026-03-25 10:52:09 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\notes.txt → Uploaded (100.00%)
+2026-03-25 10:52:09 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\config.xml → Uploaded (100.00%)
+2026-03-25 10:52:09 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.csv → Uploaded (100.00%)
+2026-03-25 10:52:09 [INFO] Total Errors: 0
+2026-03-26 09:53:04 [INFO] [THREAD 5] START: index.html
+2026-03-26 09:53:04 [INFO] [THREAD 3] START: app.log
+2026-03-26 09:53:04 [INFO] [THREAD 2] START: data.json
+2026-03-26 09:53:04 [INFO] [THREAD 1] START: config.xml
+2026-03-26 09:53:04 [INFO] [THREAD 4] START: data.csv
+2026-03-26 09:53:04 [INFO] Next: logs.txt | Remaining: 2
+2026-03-26 09:53:04 [INFO] Next: logs.txt | Remaining: 2
+2026-03-26 09:53:04 [INFO] Next: logs.txt | Remaining: 2
+2026-03-26 09:53:04 [INFO] Next: logs.txt | Remaining: 2
+2026-03-26 09:53:04 [INFO] Next: logs.txt | Remaining: 2
+2026-03-26 09:53:05 [INFO] [THREAD ] config.xml → 100.00% | Remaining: 2
+2026-03-26 09:53:05 [INFO] [THREAD ] index.html → 100.00% | Remaining: 2
+2026-03-26 09:53:05 [INFO] [THREAD ] app.log → 100.00% | Remaining: 2
+2026-03-26 09:53:05 [INFO] [THREAD ] data.json → 100.00% | Remaining: 2
+2026-03-26 09:53:05 [INFO] [THREAD ] data.csv → 100.00% | Remaining: 2
+2026-03-26 09:53:05 [INFO]  DONE: config.xml | Completed: 2/7
+2026-03-26 09:53:05 [INFO]  DONE: data.csv | Completed: 1/7
+2026-03-26 09:53:05 [INFO] [THREAD ] START: notes.txt
+2026-03-26 09:53:05 [INFO] Next: None | Remaining: 0
+2026-03-26 09:53:05 [INFO]  DONE: app.log | Completed: 5/7
+2026-03-26 09:53:05 [INFO] [THREAD ] START: logs.txt
+2026-03-26 09:53:05 [INFO]  DONE: index.html | Completed: 3/7
+2026-03-26 09:53:05 [INFO]  DONE: data.json | Completed: 4/7
+2026-03-26 09:53:05 [INFO] Next: notes.txt | Remaining: 1
+2026-03-26 09:53:05 [INFO]  DONE: logs.txt | Completed: 7/7
+2026-03-26 09:54:54 [INFO] [THREAD 1] START: app.log
+2026-03-26 09:54:54 [INFO] [THREAD 2] START: config.xml
+2026-03-26 09:54:54 [INFO] [THREAD 3] START: data.csv
+2026-03-26 09:54:54 [INFO] [THREAD 4] START: data.json
+2026-03-26 09:54:54 [INFO] Next: config.xml | Remaining: 5
+2026-03-26 09:54:54 [INFO] Next: data.csv | Remaining: 4
+2026-03-26 09:54:54 [INFO] Next: data.json | Remaining: 3
+2026-03-26 09:54:54 [INFO] Next: index.html | Remaining: 2
+2026-03-26 09:54:54 [INFO] [THREAD 5] START: index.html
+2026-03-26 09:54:54 [INFO] Next: notes.txt | Remaining: 1
+2026-03-26 09:54:54 [INFO] [THREAD ] data.csv → 100.00% | Remaining: 1
+2026-03-26 09:54:54 [INFO] [THREAD ] data.json → 100.00% | Remaining: 1
+2026-03-26 09:54:54 [INFO] [THREAD ] config.xml → 100.00% | Remaining: 1
+2026-03-26 09:54:54 [INFO] [THREAD ] index.html → 100.00% | Remaining: 1
+2026-03-26 09:54:54 [INFO] [THREAD ] app.log → 100.00% | Remaining: 1
+2026-03-26 09:54:54 [INFO]  DONE: config.xml | Completed: 1/6
+2026-03-26 09:54:54 [INFO]  DONE: data.csv | Completed: 2/6
+2026-03-26 09:54:54 [INFO]  DONE: data.json | Completed: 3/6
+2026-03-26 09:54:54 [INFO]  DONE: app.log | Completed: 4/6
+2026-03-26 09:54:54 [INFO]  DONE: index.html | Completed: 5/6
+2026-03-26 09:54:54 [INFO] [THREAD ] START: notes.txt
+2026-03-26 09:54:54 [INFO] Next: None | Remaining: 0
+2026-03-26 09:54:54 [INFO] [THREAD ] notes.txt → 100.00% | Remaining: 0
+2026-03-26 09:54:55 [INFO]  DONE: notes.txt | Completed: 6/6
+2026-03-26 09:54:55 [INFO] ===== FINAL REPORT =====
+2026-03-26 09:54:55 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.json → Uploaded (100.00%)
+2026-03-26 09:54:55 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\app.log → Uploaded (100.00%)
+2026-03-26 09:54:55 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\index.html → Uploaded (100.00%)
+2026-03-26 09:54:55 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\notes.txt → Uploaded (100.00%)
+2026-03-26 09:54:55 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\config.xml → Uploaded (100.00%)
+2026-03-26 09:54:55 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.csv → Uploaded (100.00%)
+2026-03-26 09:54:55 [INFO] Total Errors: 0
+2026-03-26 09:56:05 [INFO] [THREAD 1] START: app.log
+2026-03-26 09:56:05 [INFO] [THREAD 2] START: config.xml
+2026-03-26 09:56:05 [INFO] [THREAD 3] START: data.csv
+2026-03-26 09:56:05 [INFO] Next: config.xml | Remaining: 5
+2026-03-26 09:56:05 [INFO] Next: data.csv | Remaining: 4
+2026-03-26 09:56:05 [INFO] [THREAD 4] START: data.json
+2026-03-26 09:56:05 [INFO] Next: data.json | Remaining: 3
+2026-03-26 09:56:05 [INFO] Next: index.html | Remaining: 2
+2026-03-26 09:56:05 [INFO] [THREAD 5] START: index.html
+2026-03-26 09:56:05 [INFO] Next: notes.txt | Remaining: 1
+2026-03-26 09:56:06 [INFO] [THREAD ] app.log → 100.00% | Remaining: 1
+2026-03-26 09:56:06 [INFO] [THREAD ] index.html → 100.00% | Remaining: 1
+2026-03-26 09:56:06 [INFO] [THREAD ] data.csv → 100.00% | Remaining: 1
+2026-03-26 09:56:06 [INFO] [THREAD ] config.xml → 100.00% | Remaining: 1
+2026-03-26 09:56:06 [INFO] [THREAD ] data.json → 100.00% | Remaining: 1
+2026-03-26 09:56:06 [INFO]  DONE: data.json | Completed: 2/6
+2026-03-26 09:56:06 [INFO]  DONE: index.html | Completed: 1/6
+2026-03-26 09:56:06 [INFO]  DONE: config.xml | Completed: 3/6
+2026-03-26 09:56:06 [INFO]  DONE: app.log | Completed: 4/6
+2026-03-26 09:56:06 [INFO]  DONE: data.csv | Completed: 5/6
+2026-03-26 09:56:06 [INFO] [THREAD ] START: notes.txt
+2026-03-26 09:56:06 [INFO] Next: None | Remaining: 0
+2026-03-26 09:56:06 [INFO] [THREAD ] notes.txt → 100.00% | Remaining: 0
+2026-03-26 09:56:06 [INFO]  DONE: notes.txt | Completed: 6/6
+2026-03-26 09:56:06 [INFO] ===== FINAL REPORT =====
+2026-03-26 09:56:06 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.json → Uploaded (100.00%)
+2026-03-26 09:56:06 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\app.log → Uploaded (100.00%)
+2026-03-26 09:56:06 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\index.html → Uploaded (100.00%)
+2026-03-26 09:56:06 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\notes.txt → Uploaded (100.00%)
+2026-03-26 09:56:06 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\config.xml → Uploaded (100.00%)
+2026-03-26 09:56:06 [INFO] C:\Users\hetvi-multiicon\AspNet\S3MultiUploadApp\data.csv → Uploaded (100.00%)
+2026-03-26 09:56:06 [INFO] Total Errors: 0

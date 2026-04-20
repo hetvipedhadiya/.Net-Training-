@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "S3MultiUploadApp", "S3MultiUploadApp.csproj", "{877646C1-39B9-3FA0-173E-5297E291F2CF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{877646C1-39B9-3FA0-173E-5297E291F2CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{877646C1-39B9-3FA0-173E-5297E291F2CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{877646C1-39B9-3FA0-173E-5297E291F2CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{877646C1-39B9-3FA0-173E-5297E291F2CF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5B18ACD7-B23E-4EE7-8262-2C4170297B76}
+	EndGlobalSection
+EndGlobal
